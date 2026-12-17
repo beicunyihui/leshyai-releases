@@ -4,5 +4,7 @@
   "sha256": "A13156BA2033C5EC421DC9BC282E95E645DD1750933823FD782EA24A857E702A",
   "publishedAt": "2026-12-17",
   "notes": "采集与输入识别稳定性更新。",
-  "mirrors": []
+  "mirrors": [
+    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.1/v0.6.1.zip"
+  ]
 }
