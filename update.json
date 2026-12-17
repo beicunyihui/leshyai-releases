@@ -1,10 +1,10 @@
 {
-  "version": "0.6.2",
-  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.2/v0.6.2.zip",
-  "sha256": "2BE643701715D4D92C4847BE4A60F483C42C7C126E93C5A5A9AF586237C23E8D",
+  "version": "0.6.3",
+  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.3/v0.6.3.zip",
+  "sha256": "4244BFD2E15C77C48AF5E5255E61F6E853F3A10050F29B785686CC1BA0BE8B77",
   "publishedAt": "2026-12-17",
-  "notes": "新增自动检查、下载与重启更新；支持公开仓库直连、镜像回退、SHA-256 校验和失败恢复。",
+  "notes": "接入 leshyai 签名授权与离线激活。升级后首次启动请准备 leshyai 产品卡密；设置、思路库和 app.local.json 保留。",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.2/v0.6.2.zip"
+    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.3/v0.6.3.zip"
   ]
 }
