@@ -1,10 +1,10 @@
 {
-  "version": "0.6.1",
-  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.1/v0.6.1.zip",
-  "sha256": "A13156BA2033C5EC421DC9BC282E95E645DD1750933823FD782EA24A857E702A",
+  "version": "0.6.2",
+  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.2/v0.6.2.zip",
+  "sha256": "2BE643701715D4D92C4847BE4A60F483C42C7C126E93C5A5A9AF586237C23E8D",
   "publishedAt": "2026-12-17",
-  "notes": "采集与输入识别稳定性更新。",
+  "notes": "新增自动检查、下载与重启更新；支持公开仓库直连、镜像回退、SHA-256 校验和失败恢复。",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.1/v0.6.1.zip"
+    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.2/v0.6.2.zip"
   ]
 }
