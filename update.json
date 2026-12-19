@@ -1,10 +1,11 @@
 {
-  "version": "0.6.7",
-  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.7/v0.6.7.zip",
-  "sha256": "C6E4429A96620CBC69E7065EE3DA3A4A566988EBE41265FC73C0AB7780707DB1",
+  "version": "0.6.8",
+  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.8/v0.6.8.zip",
+  "sha256": "96C35682569411DDF2DFE17C60F9A9D169709DEA87186025A1C82A5BF4E88BF8",
   "publishedAt": "2026-12-19",
-  "notes": "双端快捷键预设、录制确认与打包、暗色界面、新授权平台体验与广告奖励、企业微信客服入口；LeshyAI 与 JyCapture 统一为 v0.6.7。",
+  "notes": "修复无代理网络下更新清单与安装包通道不足，新增 jsDelivr、gh-proxy.com 和 ghproxy 多重回退；旧通道全部超时的 v0.6.6 设备需手动升级一次。",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.7/v0.6.7.zip"
+    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.8/v0.6.8.zip",
+    "https://gh-proxy.com/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.8/v0.6.8.zip"
   ]
 }
