@@ -1,11 +1,11 @@
 {
-  "version": "0.6.9",
-  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.9/v0.6.9.zip",
-  "sha256": "89777364D4269F2E5DC6B0ED74D6F61F1D745CF464E744434881AB3BE400DCEB",
-  "publishedAt": "2026-12-19",
-  "notes": "完善六个选项卡独立简介与一屏布局；修复 JPEG 质量持久化、完整静止段清理、消息框文字裁切及悬浮窗修复按钮；明确 JyCapture 识别录制与 LeshyAI 模拟实剪的快捷键边界。",
+  "version": "0.6.10",
+  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.10/v0.6.10.zip",
+  "sha256": "D536E72187D8EAD1D42BDE41BE3ACD826C7AC69DFCEEB9EC9DB9A825EA455BB7",
+  "publishedAt": "2026-12-20",
+  "notes": "新增回放前独立工程与素材顺序校验，完整复现鼠标按住时长；LeshyAI 默认 F9/F10 并提供组合键兜底；完善暂停中间文件清理、剪映 12 识别与双端窗口适配。",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.9/v0.6.9.zip",
-    "https://gh-proxy.com/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.9/v0.6.9.zip"
+    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.10/v0.6.10.zip",
+    "https://gh-proxy.com/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.10/v0.6.10.zip"
   ]
 }
