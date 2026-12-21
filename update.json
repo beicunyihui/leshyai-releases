@@ -1,11 +1,11 @@
 {
-  "version": "0.6.10",
-  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.10/v0.6.10.zip",
-  "sha256": "D536E72187D8EAD1D42BDE41BE3ACD826C7AC69DFCEEB9EC9DB9A825EA455BB7",
-  "publishedAt": "2026-12-20",
-  "notes": "新增回放前独立工程与素材顺序校验，完整复现鼠标按住时长；LeshyAI 默认 F9/F10 并提供组合键兜底；完善暂停中间文件清理、剪映 12 识别与双端窗口适配。",
+  "version": "0.6.11",
+  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.11/v0.6.11.zip",
+  "sha256": "37908441EB4C204074CCC6F2D21B46A8C778CB2A50220788DBD374129F936CF6",
+  "publishedAt": "2026-12-21",
+  "notes": "AI 粗剪新增动作级断点续跑，避免重试重复拖入素材或识别字幕；支持指定起始阶段，演练不再调整布局；LeshyAI 与 JyCapture 均加入首次启动五页教学及帮助页“软件教学”入口。",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.10/v0.6.10.zip",
-    "https://gh-proxy.com/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.10/v0.6.10.zip"
+    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.11/v0.6.11.zip",
+    "https://gh-proxy.com/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.11/v0.6.11.zip"
   ]
 }
