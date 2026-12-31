@@ -8,8 +8,8 @@
   "publishedAt": "2026-12-31",
   "notes": "安装器现在能一次性装好剪辑台的全部组件（Node、ffmpeg、openfilm 本体与依赖、渲染内核 Chromium），装完即可离线打开剪辑台并出片；主程序优先调用本地 openfilm 包，不再依赖首次联网拉取；安装器按 install.json 清单清理旧版本遗留文件。",
   "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.14/v0.6.14.zip",
-  "installerBuild": 4,
-  "installerSha256": "24FDF3F4C91A6EF46F96C8E606CFFF111F20AA93FE0FFE7AE441CCB96057FD62",
+  "installerBuild": 5,
+  "installerSha256": "28CD7533F54FA3AF861A862BA65419164DDD12C0995F4813E4EEC0C2FD692728",
   "installerUrl": "https://github.com/beicunyihui/leshyai-releases/releases/latest/download/LeshyAIdownload.exe",
   "installerMirrors": [
     "https://gh-proxy.com/https://github.com/beicunyihui/leshyai-releases/releases/latest/download/LeshyAIdownload.exe",
