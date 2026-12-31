@@ -1,11 +1,11 @@
 {
-  "version": "0.6.13",
+  "version": "0.6.14",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.13/v0.6.13.zip",
-    "https://gh-proxy.com/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.13/v0.6.13.zip"
+    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.14/v0.6.14.zip",
+    "https://gh-proxy.com/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.14/v0.6.14.zip"
   ],
-  "sha256": "3916172B7AABFFC8E800C8DF623397A24E664204E872F560C0BC68AF5847E11E",
+  "sha256": "AC84B0213F9055CDE137DE4F30074712BB74B90F10E83904E6F1AC6F7B0A0FBE",
   "publishedAt": "2026-12-31",
-  "notes": "新增剪辑台页，用 WebView2 内嵌 OpenFilm Studio，可直接在窗口内编辑并可命令行渲染 MP4；修复缺 DLL 时启动崩溃与自动更新白名单未含 WebView2 依赖；新增剪映草稿明文旁路（可选组件）与粗剪六步明文进度证据。",
-  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.13/v0.6.13.zip"
+  "notes": "安装器现在能一次性装好剪辑台的全部组件（Node、ffmpeg、openfilm 本体与依赖、渲染内核 Chromium），装完即可离线打开剪辑台并出片；主程序优先调用本地 openfilm 包，不再依赖首次联网拉取；安装器按 install.json 清单清理旧版本遗留文件。",
+  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.14/v0.6.14.zip"
 }
