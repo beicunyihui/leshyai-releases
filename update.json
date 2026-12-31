@@ -1,11 +1,11 @@
 {
-  "version": "0.6.11",
-  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.11/v0.6.11.zip",
-  "sha256": "37908441EB4C204074CCC6F2D21B46A8C778CB2A50220788DBD374129F936CF6",
-  "publishedAt": "2026-12-21",
-  "notes": "AI 粗剪新增动作级断点续跑，避免重试重复拖入素材或识别字幕；支持指定起始阶段，演练不再调整布局；LeshyAI 与 JyCapture 均加入首次启动五页教学及帮助页“软件教学”入口。",
+  "version": "0.6.13",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.11/v0.6.11.zip",
-    "https://gh-proxy.com/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.11/v0.6.11.zip"
-  ]
+    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.13/v0.6.13.zip",
+    "https://gh-proxy.com/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.13/v0.6.13.zip"
+  ],
+  "sha256": "3916172B7AABFFC8E800C8DF623397A24E664204E872F560C0BC68AF5847E11E",
+  "publishedAt": "2026-12-31",
+  "notes": "新增剪辑台页，用 WebView2 内嵌 OpenFilm Studio，可直接在窗口内编辑并可命令行渲染 MP4；修复缺 DLL 时启动崩溃与自动更新白名单未含 WebView2 依赖；新增剪映草稿明文旁路（可选组件）与粗剪六步明文进度证据。",
+  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.13/v0.6.13.zip"
 }
