@@ -1,13 +1,13 @@
 {
-  "version": "0.6.16",
+  "version": "0.6.17",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.16/v0.6.16.zip",
-    "https://gh-proxy.com/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.16/v0.6.16.zip"
+    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.17/v0.6.17.zip",
+    "https://gh-proxy.com/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.17/v0.6.17.zip"
   ],
-  "sha256": "468B5CE2A59E206BF4CF758238905E5C616BE3BCD7E8CBFD3D1AF631FAB0EDC6",
+  "sha256": "BDB5ABBE70AA37A4E5369F8F88FAD7ABC747B35998B3310A1049FF04CECD0F5B",
   "publishedAt": "2027-01-01",
-  "notes": "新增白绿浅色外观（可跟随系统日夜切换），深色完整保留，设置页新增「外观」。剪辑台改为沉浸模式：进入即收起左侧导航、编辑区铺满整窗，顶部「≡ LeshyAI」可叫回菜单，并新增「在浏览器打开」。修复剪辑台页索引写错导致的整页空白、拖入图片顶掉编辑器、Files 添加文件打不开等问题。JyCapture 同步白绿配色与日夜设置。",
-  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.16/v0.6.16.zip",
+  "notes": "修复内置自动更新报「更新包包含未允许的文件」：LeshyAI 与 JyCapture 的更新包白名单不再逐版硬编码，改为按发布包规则判定（主程序、出厂配置、同级 DLL、采集器放行，未知文件仍拒绝）。0.6.15/0.6.16 的 JyCapture 独立更新会报该错误，请用 LeshyAI 内置更新或 LeshyAIdownload.exe 覆盖安装一次。",
+  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.17/v0.6.17.zip",
   "installerBuild": 5,
   "installerSha256": "5C5E069674BAD358CAB8FE451668BC276832FBD3E0368D0CDADDA137C340EA9F",
   "installerUrl": "https://github.com/beicunyihui/leshyai-releases/releases/latest/download/LeshyAIdownload.exe",
