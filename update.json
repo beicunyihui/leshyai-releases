@@ -1,15 +1,15 @@
 {
-  "version": "0.6.19",
+  "version": "0.6.20",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.19/v0.6.19.zip",
-    "https://gh-proxy.com/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.19/v0.6.19.zip"
+    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.20/v0.6.20.zip",
+    "https://gh-proxy.com/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.20/v0.6.20.zip"
   ],
-  "sha256": "DA4872BF081AABBB434B16079EE42D89BE3ACE6F0E450F520ED12B00346B5843",
+  "sha256": "184492627685CB1E6231E5F517676CD4F644A3E48B60BED40F4495A2E2800DBB",
   "publishedAt": "2027-01-01",
-  "notes": "LeshyAI 与 JyCapture 新增中英双语界面（设置页可切换：跟随主程序 / 中文 / English，重启生效），下载器同步支持语言切换和「联系客服」弹窗；修复引导教程、用户须知、联系客服等弹窗在英文下的裁字、遮挡与按钮被覆盖，修复 JyCapture 标签页 & 被当快捷键、英文标签压住输入框、复选框 1px 边框残影，以及多行文案翻译失效的问题。",
-  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.19/v0.6.19.zip",
-  "installerBuild": 6,
-  "installerSha256": "3332C503E2C52A6AFA7D719EEFFD12DF26514B1419544FCD4D1210CEBA0725C8",
+  "notes": "剪辑台会自动收起和展开左侧菜单：内嵌编辑器加载完成时菜单收起、退到网页端或空状态时展开，顶栏按钮在「≡ 收起菜单 / ≡ 展开菜单」之间随状态切换，侧栏右上角另有「≡ 收起」按钮；安装器首次安装时同时生成 LeshyAI 与 JyCapture 的桌面/开始菜单快捷方式，已存在且指向同一程序的快捷方式不再重复创建；安装器启动时先判断连接方式，检测到系统代理就按清单顺序取包，判定为直连时并行测速各镜像并优先使用最快的（低于 8KB/s 或不可达的排末尾，结果写入安装日志）；安装器 build 升到 7。",
+  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.20/v0.6.20.zip",
+  "installerBuild": 7,
+  "installerSha256": "243E1A15A32E77AAD6DE34B72C81CF1701704283E2411FEB1D9AFF2728F2FE79",
   "installerUrl": "https://github.com/beicunyihui/leshyai-releases/releases/latest/download/LeshyAIdownload.exe",
   "installerMirrors": [
     "https://gh-proxy.com/https://github.com/beicunyihui/leshyai-releases/releases/latest/download/LeshyAIdownload.exe",
