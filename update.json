@@ -1,13 +1,13 @@
 {
-  "version": "0.6.17",
+  "version": "0.6.18",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.17/v0.6.17.zip",
-    "https://gh-proxy.com/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.17/v0.6.17.zip"
+    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.18/v0.6.18.zip",
+    "https://gh-proxy.com/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.18/v0.6.18.zip"
   ],
-  "sha256": "BDB5ABBE70AA37A4E5369F8F88FAD7ABC747B35998B3310A1049FF04CECD0F5B",
+  "sha256": "8A0BEE97BBB1221D3154459527E325950E91444A079D0421B41A562FF7DBB6A9",
   "publishedAt": "2027-01-01",
-  "notes": "修复内置自动更新报「更新包包含未允许的文件」：LeshyAI 与 JyCapture 的更新包白名单不再逐版硬编码，改为按发布包规则判定（主程序、出厂配置、同级 DLL、采集器放行，未知文件仍拒绝）。0.6.15/0.6.16 的 JyCapture 独立更新会报该错误，请用 LeshyAI 内置更新或 LeshyAIdownload.exe 覆盖安装一次。",
-  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.17/v0.6.17.zip",
+  "notes": "剪辑台编辑器服务改为常驻：进入剪辑台即预热，同一工程再次进入直接复用不再等 node 启动；换工程才重启服务；关闭软件或更新退出时连同 node 子进程一起结束，不再残留后台服务。「在浏览器打开」复用同一服务地址，不再多起一套进程。",
+  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.18/v0.6.18.zip",
   "installerBuild": 5,
   "installerSha256": "5C5E069674BAD358CAB8FE451668BC276832FBD3E0368D0CDADDA137C340EA9F",
   "installerUrl": "https://github.com/beicunyihui/leshyai-releases/releases/latest/download/LeshyAIdownload.exe",
