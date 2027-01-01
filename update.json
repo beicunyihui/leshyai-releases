@@ -1,13 +1,13 @@
 {
-  "version": "0.6.15",
+  "version": "0.6.16",
   "mirrors": [
-    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.15/v0.6.15.zip",
-    "https://gh-proxy.com/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.15/v0.6.15.zip"
+    "https://ghproxy.net/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.16/v0.6.16.zip",
+    "https://gh-proxy.com/https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.16/v0.6.16.zip"
   ],
-  "sha256": "5427968B98B2FE7E9E0371494747C0D68E72B903277A107183ABDCA95F5BC494",
-  "publishedAt": "2026-12-31",
-  "notes": "剪辑台可以独立开工：新增新建工程与导入剪映草稿，不用再先去智能剪辑选素材；OpenFilm 出片按钮移到剪辑台。安装器新增代理状态提示、断点续传（中断后自动刷代理重试）、完成后自动关闭并打开安装目录，并在桌面与开始菜单创建快捷方式。",
-  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.15/v0.6.15.zip",
+  "sha256": "468B5CE2A59E206BF4CF758238905E5C616BE3BCD7E8CBFD3D1AF631FAB0EDC6",
+  "publishedAt": "2027-01-01",
+  "notes": "新增白绿浅色外观（可跟随系统日夜切换），深色完整保留，设置页新增「外观」。剪辑台改为沉浸模式：进入即收起左侧导航、编辑区铺满整窗，顶部「≡ LeshyAI」可叫回菜单，并新增「在浏览器打开」。修复剪辑台页索引写错导致的整页空白、拖入图片顶掉编辑器、Files 添加文件打不开等问题。JyCapture 同步白绿配色与日夜设置。",
+  "url": "https://github.com/beicunyihui/leshyai-releases/releases/download/v0.6.16/v0.6.16.zip",
   "installerBuild": 5,
   "installerSha256": "5C5E069674BAD358CAB8FE451668BC276832FBD3E0368D0CDADDA137C340EA9F",
   "installerUrl": "https://github.com/beicunyihui/leshyai-releases/releases/latest/download/LeshyAIdownload.exe",
